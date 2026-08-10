@@ -1,0 +1,33 @@
+class Subject:
+    def __init__(self, name, marks):
+        self.name = name
+        self.marks = marks
+    def display(self):
+        print("Subject :", self.name)
+        print("Marks   :", self.marks)
+class Student:
+    def __init__(self, name, roll):
+        self.name = name
+        self.roll = roll
+        self.subjects = []      # Student HAS-A list of Subject objects
+    def add_subject(self, subject):
+        self.subjects.append(subject)
+    def display(self):
+        print("Student Name :", self.name)
+        print("Roll No      :", self.roll)
+        print("\nSubjects:")
+        for sub in self.subjects:
+            sub.display()
+            print("-----------------")
+# Create Subject objects
+s1 = Subject("Python", 90)
+s2 = Subject("Java", 85)
+s3 = Subject("Database", 88)
+# Create Student object
+st = Student("Rahul", 101)
+# Add subjects
+st.add_subject(s1)
+st.add_subject(s2)
+st.add_subject(s3)
+# Display details
+st.display()

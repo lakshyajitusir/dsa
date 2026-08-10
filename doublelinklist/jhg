@@ -1,0 +1,8 @@
+preorder->root left right
+1 2 5 9 3 6 7 10 4 8
+
+inorder->left root right
+
+9 5 2 1 6 3 7 10 4 8
+
+	
